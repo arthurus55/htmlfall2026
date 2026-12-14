@@ -17,3 +17,23 @@ class GlobalHeader extends HTMLElement {
 }
 
 customElements.define('global-header', GlobalHeader);
+
+/* global footer */
+
+class GlobalFooter extends HTMLElement {
+    connectedCallback() {
+        this.innerHTML = `
+      <footer class="gfooter">
+        <a href="/index.html" class="flogo">Fidelity Electronics© All rights reserved.</a>
+       <div class="fContact">
+                <p class="fcontactPhone">Phone: 1-555-555-5555</p>
+                <p class="fcontactEmail">Email: customerservice@fidelityelectronics.com</p>
+                <p class="fcontactAddress">Mailing address: 1 Georgian Dr., Barrie, ON, Canada L4M 3X9</p>
+                <p class="fcontactHours">Hours: Monday to Friday 9:30AM-5:00PM</p>
+            </div>
+      </footer>
+    `;
+    }
+}
+
+customElements.define('global-footer', GlobalFooter);
