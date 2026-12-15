@@ -1,4 +1,14 @@
-﻿/* remove browser default spacing */
+﻿/* the font*/
+
+
+.inter-uniquifier {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* remove browser default spacing */
 * {
     margin: 0;
     padding: 0;
@@ -6,6 +16,7 @@
 }
 body {
 
+    font-family: Inter, sans-serif;
 
     .hero {
         position: relative;
@@ -21,6 +32,7 @@ body {
 
     .mask {
         display: flex;
+        font-family: aria;
         position: absolute;
         flex-direction: column;
         color: #ffffff;
@@ -39,7 +51,7 @@ body {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        background-color: white;
+        background-color: #F2F2F2;
         padding: 20px 50px;
         width: 100%;
         box-sizing: border-box;
@@ -79,7 +91,7 @@ body {
     .motto {
         display: flex;
         flex-direction: column;
-        border: 2px solid #000000 ;
+        border: 2px solid #000000;
         color: #000000;
         width: max-content;
         max-width: 65%;
@@ -166,7 +178,7 @@ body {
     display: flex;
     flex-direction: column;
     position: absolute;
-    top: 45%;
+    top: 30%;
     left: 10%;
     max-width: 350px;
 }
@@ -178,7 +190,6 @@ body {
 
 .contactHero h1 {
     color: #ffffff;
-    -webkit-text-stroke: 1.5px black;
     font-size: 3rem;
 }
 
